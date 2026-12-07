@@ -34,7 +34,7 @@ The course area presents lesson navigation, learning progress, and the course co
 5. AI Tutor
 The AI Tutor interface lets a learner submit a question or confusing passage and request a simplified explanation.
 
-6. Database and Project Structure
+6. Database Structure
 A visual reference to the project's database structure and supporting implementation.
 
 Core Capabilities
@@ -126,6 +126,8 @@ Authentication	Supabase Auth
 Database	PostgreSQL through Supabase
 File storage	Supabase Storage
 AI learning assistance	AI Tutor integration
+
+
 Local Development
 Prerequisites
 - Node.js
