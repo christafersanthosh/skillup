@@ -7,7 +7,6 @@ The platform is being developed around a simple learning journey: discover a cou
 Current stage: SkillUp has a working MVP. The current application demonstrates course discovery, learner sign-in, an enrolment flow, a student dashboard, course-learning pages and an AI Tutor interface. Production launch still requires verification of live payments, published course content, educator onboarding, administration workflows and deployment readiness. Planned features are identified separately below.
 
 Website preview
-The images below use the exact filenames currently present in the repository's screenshots/ folder.
 Homepage
 
 Course catalogue
