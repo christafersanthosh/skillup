@@ -14,6 +14,12 @@ dist-ssr
 .vinxi
 .tanstack/**
 .nitro
+<<<<<<< HEAD
+=======
+.env
+.env.*
+!.env.example
+>>>>>>> 2f393f8d07d6561eaa022321f701c2fed6e30aef
 *.local
 
 # Wrangler / Cloudflare
@@ -30,6 +36,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
 # Environment secrets
 .env
 .env.*
@@ -42,3 +49,5 @@ dist/
 
 # Local files
 .DS_Store
+=======
+>>>>>>> 2f393f8d07d6561eaa022321f701c2fed6e30aef
