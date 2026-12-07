@@ -1,6 +1,9 @@
 SkillUp — Practical Learning & Educator Platform
+
 A full-stack online learning platform concept for discovering practical courses, learning at your own pace and connecting with educators.
-SkillUp is an education-business MVP designed to bring learners and educators together through affordable, career-oriented courses. The platform demonstrates course discovery, learner accounts, course enrolment, a student dashboard, lesson navigation and an AI-powered learning assistant.
+
+SkillUp is an education-business MVP designed to bring learners and educators together through affordable, career-oriented courses. The platform demonstrates 
+course discovery, learner accounts, course enrolment, a student dashboard, lesson navigation and an AI-powered learning assistant.
 The business direction is to help students and working professionals build practical skills through structured learning, while creating a pathway for independent educators to offer courses and tutoring through SkillUp as the educator network grows.
 > **Important:** SkillUp is an MVP and portfolio/business concept, not yet a fully launched commercial service. Course content, instructor onboarding, payment processing, operational workflows and production deployment must be verified before accepting real learners or payments. Screenshots demonstrate the current application interface; they do not imply that every advertised capability is production-ready.
 ---
