@@ -1,175 +1,201 @@
-SkillUp — A Practical Learning Platform
-Learn. Build. Grow.
+SkillUp — Practical Learning & Educator Platform
+A full-stack online learning platform concept for discovering practical courses, learning at your own pace and connecting with educators.
+SkillUp is an education-business MVP designed to bring learners and educators together through affordable, career-oriented courses. The platform demonstrates course discovery, learner accounts, course enrolment, a student dashboard, lesson navigation and an AI-powered learning assistant.
+The business direction is to help students and working professionals build practical skills through structured learning, while creating a pathway for independent educators to offer courses and tutoring through SkillUp as the educator network grows.
+> **Important:** SkillUp is an MVP and portfolio/business concept, not yet a fully launched commercial service. Course content, instructor onboarding, payment processing, operational workflows and production deployment must be verified before accepting real learners or payments. Screenshots demonstrate the current application interface; they do not imply that every advertised capability is production-ready.
+---
+Project Overview
+SkillUp is designed around two groups:
+Learners who want accessible, practical courses and a clear way to track their learning.
+Educators who may want to teach, create learning material or offer tutoring opportunities through the platform.
+The current MVP focuses on the learner journey:
+Discover courses through the course catalogue.
+Create an account and sign in.
+Enrol in a course.
+Access the course learning area and lesson list.
+Track course progress from the student dashboard.
+Ask the AI Tutor for help understanding a topic.
+The educator-facing business model is planned to grow around instructor applications, educator profiles, course contributions and tutoring enquiries. These workflows should be treated as planned capabilities until they are implemented and tested.
+---
+Application Screenshots
+1. SkillUp Homepage
 
-SkillUp is an emerging online education business designed to connect learners with practical, career-oriented courses and, as the educator network grows, connect learners with skilled instructors for tutoring and teaching.
+The landing page introduces SkillUp, highlights the learning proposition and directs visitors towards available courses.\
 
-The platform is being developed around a simple learning journey: discover a course, enrol, learn at your own pace, track progress, and get help from an AI learning assistant.
-Current stage: SkillUp has a working MVP. The current application demonstrates course discovery, learner sign-in, an enrolment flow, a student dashboard, course-learning pages and an AI Tutor interface. Production launch still requires verification of live payments, published course content, educator onboarding, administration workflows and deployment readiness. Planned features are identified separately below.
+![SkillUp Homepage](screenshots/dashboard%20%282%29.png)
 
-Website preview
-Homepage
+3. Course Catalogue
+   
+Learners can browse the available course offering and review course topics, level, estimated duration and displayed pricing.
 
-Course catalogue
+![SkillUp Course Catalogue](screenshots/courses.png)
 
+5. Student Dashboard
+
+The learner dashboard provides an overview of enrolled learning and course progress.
+
+![SkillUp Student Dashboard](screenshots/student-dashboard.png)
+
+7. Course Learning Experience
+   
+The course area presents lesson navigation, learning progress and the course content experience.
+
+![SkillUp Course Learning Experience](screenshots/course-analysis.png)
+
+9. AI Tutor
+    
+The AI Tutor interface lets a learner submit a question or confusing passage and request a simplified explanation.
+
+![SkillUp AI Tutor](screenshots/AI-Chatboat.png)
+
+11. Data and Project Structure
+    
+A visual reference to the project's database structure and supporting implementation.
+
+![SkillUp Database Structure](screenshots/database%20structure.png)
+
+---
+Core Capabilities
+Learner experience
+Course discovery and catalogue browsing
+Learner registration and sign-in
+Course enrolment flow
 Student dashboard
-
-Course learning experience
-
-AI Tutor
-
-Backend / project structure
-
-The business
-SkillUp aims to serve learners who want practical skills for education, work and career development. The initial course direction focuses on data and workplace tools, with affordable self-paced learning and a future option to learn directly from independent educators.
-Value for learners
-- Practical, job-oriented learning.
-- Structured courses with modules and lessons.
-- A learner account and dashboard.
-- Course enrolment and learning progress.
-- An AI Tutor interface to help explain learning topics.
-- A future pathway to request tutoring from instructors.
-Value for educators
-SkillUp plans to invite knowledgeable educators to apply to teach or offer tutoring in their areas of expertise. The intended onboarding process includes subject expertise, qualifications, experience, application review and approval before an educator is listed.
-Business model direction
-- Paid self-paced courses.
-- Instructor-led tutoring or live classes.
-- Potential educator revenue-sharing arrangements.
-- Additional courses and learning programmes as the platform expands.
-Pricing, payment collection, instructor commissions and refund terms must be finalized before commercial launch. A price displayed in the current interface should not be interpreted as confirmation that live payment processing is enabled.
-Product capabilities
-Demonstrated in the current MVP
-- Public homepage and course catalogue.
-- Course search and category/level filtering interface.
-- Authentication integration.
-- Course enrolment flow.
-- Student dashboard showing enrolled courses.
-- Course learning page with module and lesson navigation.
-- Lesson completion and progress interface.
-- AI Tutor interface for learner questions.
-Planned or still to be completed and verified
-- Public production deployment and custom domain.
-- Live payment gateway, order confirmation and refund handling.
-- Complete lesson video and downloadable learning content.
-- Assignment submission and instructor evaluation workflow.
-- Educator application, verification and approval.
-- Teacher dashboard for course and tutoring management.
-- Admin dashboard and operational reporting.
-- Production security, privacy, backup and monitoring checks.
-Learner journey
-```mermaid
-flowchart TD
-    A[Visit SkillUp website] --> B[Browse course catalogue]
-    B --> C[Open course details]
-    C --> D[Create account or sign in]
-    D --> E[Enrol in a course]
-    E --> F[Open student dashboard]
-    F --> G[Study modules and lessons]
-    G --> H[Track lesson completion]
-    G --> I[Ask the AI Tutor]
-    H --> J[Continue learning]
-    I --> J
+Course lesson navigation
+Learning progress display
+AI Tutor question-and-explanation interface
+Educator and tutoring direction
+SkillUp is intended to create an opportunity for educators to approach the platform and express interest in teaching or tutoring. The longer-term educator workflow may include:
+Educator interest and application form
+Review and approval of educator applications
+Public instructor profiles
+Course proposal and content submission
+Learner-to-educator tutoring enquiries
+These are roadmap items unless explicitly implemented in the current application.
+Business direction
+SkillUp aims to build a practical learning marketplace with:
+Affordable, job-oriented courses
+Self-paced digital learning
+A growing network of independent educators
+Potential tutoring and instructor-led learning
+A learner experience that supports continued progress
+---
+Application Workflow
+```text
+                    SKILLUP PLATFORM
+                           |
+             +-------------+-------------+
+             |                           |
+          LEARNER                     EDUCATOR
+             |                           |
+       Visit website              Express interest
+             |                           |
+       Browse courses             Apply to teach
+             |                           |
+       Create account             Application review
+             |                           |
+       Enrol in course             Educator onboarding
+             |                           |
+       Open course                 Teach / offer tutoring
+             |                           |
+       View lessons                     |
+             |                           |
+       Track progress                   |
+             |                           |
+       Ask AI Tutor                     |
+             |                           |
+             +-------------+-------------+
+                           |
+                    Skill development
 ```
-Educator journey — planned workflow
-```mermaid
-flowchart TD
-    A[Educator visits SkillUp] --> B[Read Teach with SkillUp information]
-    B --> C[Submit educator application]
-    C --> D[SkillUp reviews profile and expertise]
-    D --> E{Application decision}
-    E -->|Approved| F[Educator onboarding]
-    E -->|More information needed| G[Request additional details]
-    E -->|Declined| H[Notify applicant]
-    F --> I[Create or contribute to courses]
-    F --> J[Offer tutoring]
+The learner path reflects the current MVP direction. The educator path describes the intended business workflow and should not be interpreted as fully implemented.
+---
+High-Level Architecture
+```text
+                   WEB BROWSER
+                       |
+                       v
+             REACT FRONTEND APPLICATION
+                       |
+                       v
+             TANSTACK START APPLICATION
+                       |
+          +------------+-------------+
+          |            |             |
+          v            v             v
+       AUTH         COURSE         AI TUTOR
+     WORKFLOW       WORKFLOW       REQUESTS
+          |            |             |
+          +------------+-------------+
+                       |
+                       v
+                 SUPABASE
+          +------------+-------------+
+          |            |             |
+          v            v             v
+      AUTHENTICATION  DATABASE     STORAGE
+                     (POSTGRES)   (ASSETS)
+                       |
+                       v
+              LEARNER / COURSE DATA
 ```
-The educator journey describes the intended business process. It should not be considered operational until the application and review features are implemented and tested.
-High-level system architecture
-```mermaid
-flowchart TB
-    subgraph Users
-      L[Learners]
-      T[Educators]
-      A[Platform Admin]
-    end
-
-    subgraph Frontend["SkillUp web application"]
-      WEB[React UI]
-      PAGES[Home and course catalogue]
-      DASH[Student dashboard]
-      PLAYER[Course learning pages]
-      AI[AI Tutor interface]
-    end
-
-    subgraph Backend["Application and service layer"]
-      APP[TanStack Start application]
-      AUTH[Supabase Auth]
-      API[Server routes and application logic]
-      TUTOR[AI Tutor service integration]
-    end
-
-    subgraph Data["Supabase platform"]
-      DB[(PostgreSQL database)]
-      STORE[Supabase Storage]
-      RLS[Row Level Security]
-    end
-
-    L --> WEB
-    T --> WEB
-    A --> WEB
-    WEB --> PAGES
-    WEB --> DASH
-    WEB --> PLAYER
-    WEB --> AI
-    PAGES --> APP
-    DASH --> APP
-    PLAYER --> APP
-    AI --> TUTOR
-    APP --> AUTH
-    APP --> API
-    API --> DB
-    API --> STORE
-    DB --- RLS
-    TUTOR --> API
-```
-This is a high-level logical view of the application components, not a verified production deployment topology. Exact routes, AI provider configuration, database tables and access policies should be documented from the implementation as they are audited.
-Technology stack
-Area	Technology
+This is a conceptual view of the application structure based on the technologies used in the project. Exact request paths and deployed infrastructure may differ by environment.
+---
+Technology Stack
+Layer	Technology
+Frontend	React, TypeScript
 Application framework	TanStack Start
-Frontend	React
-Language	TypeScript
 Styling	Tailwind CSS
+Backend services	Supabase
 Authentication	Supabase Auth
-Database	Supabase / PostgreSQL
+Database	PostgreSQL through Supabase
 File storage	Supabase Storage
-Development and build	Vite
-
-
-Local development
+AI learning assistance	AI Tutor integration
+---
+Local Development
 Prerequisites
-- Node.js
-- npm
-- Git
-1. Clone the repository
+Node.js
+npm
+Git
+Setup
+```bash
 git clone https://github.com/christafersanthosh/skillup.git
 cd skillup
-2. Install dependencies
 npm install
-3. Configure environment variables
-Create a local .env file based on .env.example and provide the required Supabase configuration.
-
-Keep .env out of Git. Never place a Supabase service-role key or other privileged secret in browser code, public files, screenshots or the repository. Privileged keys must remain server-side.
-4. Run the development server
+```
+Create a local `.env` file using the variable names and placeholders in `.env.example`. Add your own Supabase and AI service configuration locally.
+```bash
 npm run dev
-Open the local address printed in the terminal.
-5. Build the application
+```
+Open the local URL printed by the development server.
+Production build
+```bash
 npm run build
-Business and launch roadmap
-1. Stabilize the learner experience — test registration, login, enrolment, dashboard and lesson progress.
-2. Publish real course content — upload complete lessons, resources and practical assignments.
-3. Launch educator onboarding — build application, review, approval and teacher tools.
-4. Complete commercial operations — configure payment gateway, receipts, refunds, pricing and educator payouts.
-5. Prepare public launch — connect a custom domain, publish legal policies, verify security and monitor the production service.
-Get in touch
-SkillUp is being developed as an independent education initiative. Learners and educators interested in practical, career-oriented learning can follow the platform as its public launch and educator programme take shape.
-
+```
+Use the deployment instructions for the hosting platform selected for your environment. Do not commit `.env` files, service-role keys or other secrets.
+---
+Configuration and Security Notes
+Keep environment-specific credentials in `.env`.
+Never expose a Supabase service-role key in browser code.
+Use the public/publishable key only in the client where appropriate.
+Configure and test database Row Level Security (RLS) policies before handling real learner data.
+Do not use real student or payment information in demo environments.
+Verify authentication, enrolment permissions, file access and AI service limits before production launch.
+---
+Roadmap
+Complete and verify educator application and onboarding workflows.
+Add educator profiles and course submission/review tools.
+Build assignment submission and teacher feedback workflows.
+Verify payment provider integration and order/access handling before commercial use.
+Improve course administration and content publishing.
+Add production monitoring, privacy controls and deployment hardening.
+Connect a custom domain when the business is ready to launch.
+---
+Project Status
+Current stage: Working MVP / business concept in development.
+The current application demonstrates the learner-facing course discovery and learning experience. SkillUp's broader goal is to become an education platform where learners can find practical courses and educators can approach the platform to teach or provide tutoring.
+---
+Repository
+GitHub — christafersanthosh/skillup
+---
 SkillUp — Learn. Build. Grow.
