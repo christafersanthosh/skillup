@@ -3,10 +3,11 @@ Learn. Build. Grow.
 
 SkillUp is an emerging online education business designed to connect learners with practical, career-oriented courses and, as the educator network grows, connect learners with skilled instructors for tutoring and teaching.
 
-The platform is being built around an accessible learning experience: discover a course, enrol, learn at your own pace, track progress, and get help from an AI learning assistant.
-Current stage: SkillUp has a working web application and an early-stage MVP. Course discovery, learner sign-in, enrolment flow, a student dashboard, course learning pages and the AI Tutor have been demonstrated locally. Public launch readiness still depends on production deployment, verified payment processing, published lesson content, and completion of educator onboarding and administration workflows. Screenshots show the current application, not a guarantee that every planned service is already live.
+The platform is being developed around a simple learning journey: discover a course, enrol, learn at your own pace, track progress, and get help from an AI learning assistant.
+Current stage: SkillUp has a working MVP. The current application demonstrates course discovery, learner sign-in, an enrolment flow, a student dashboard, course-learning pages and an AI Tutor interface. Production launch still requires verification of live payments, published course content, educator onboarding, administration workflows and deployment readiness. Planned features are identified separately below.
 
 Website preview
+The images below use the exact filenames currently present in the repository's screenshots/ folder.
 Homepage
 
 Course catalogue
@@ -17,36 +18,36 @@ Course learning experience
 
 AI Tutor
 
-Current codebase structure
+Backend / project structure
 
 The business
-SkillUp is intended to serve learners who want practical skills for education, work and career development. The initial course direction focuses on data and workplace tools, with an affordable course offering and a future option to learn directly from independent educators.
+SkillUp aims to serve learners who want practical skills for education, work and career development. The initial course direction focuses on data and workplace tools, with affordable self-paced learning and a future option to learn directly from independent educators.
 Value for learners
-- Practical, job-oriented learning rather than theory alone.
+- Practical, job-oriented learning.
 - Structured courses with modules and lessons.
 - A learner account and dashboard.
 - Course enrolment and learning progress.
-- An AI Tutor to help explain confusing concepts.
+- An AI Tutor interface to help explain learning topics.
 - A future pathway to request tutoring from instructors.
 Value for educators
-SkillUp's planned educator programme will invite knowledgeable instructors to apply to teach or offer tutoring. The intended onboarding process includes subject expertise, qualifications, experience, application review and approval before an educator is listed.
+SkillUp plans to invite knowledgeable educators to apply to teach or offer tutoring in their areas of expertise. The intended onboarding process includes subject expertise, qualifications, experience, application review and approval before an educator is listed.
 Business model direction
 - Paid self-paced courses.
 - Instructor-led tutoring or live classes.
-- Future educator revenue-sharing arrangements.
+- Potential educator revenue-sharing arrangements.
 - Additional courses and learning programmes as the platform expands.
-Pricing, payment collection, instructor commissions and refund terms must be finalized and published before commercial launch. A price displayed in the current interface should not be interpreted as confirmation that live payment processing is enabled.
+Pricing, payment collection, instructor commissions and refund terms must be finalized before commercial launch. A price displayed in the current interface should not be interpreted as confirmation that live payment processing is enabled.
 Product capabilities
 Demonstrated in the current MVP
 - Public homepage and course catalogue.
 - Course search and category/level filtering interface.
-- User authentication integration.
+- Authentication integration.
 - Course enrolment flow.
 - Student dashboard showing enrolled courses.
 - Course learning page with module and lesson navigation.
 - Lesson completion and progress interface.
 - AI Tutor interface for learner questions.
-Planned / still to be completed and verified
+Planned or still to be completed and verified
 - Public production deployment and custom domain.
 - Live payment gateway, order confirmation and refund handling.
 - Complete lesson video and downloadable learning content.
@@ -82,7 +83,7 @@ flowchart TD
     F --> I[Create or contribute to courses]
     F --> J[Offer tutoring]
 ```
-The educator workflow describes the intended business process; it should not be considered implemented until the application and review features are built and tested.
+The educator journey describes the intended business process. It should not be considered operational until the application and review features are implemented and tested.
 High-level system architecture
 ```mermaid
 flowchart TB
@@ -94,15 +95,16 @@ flowchart TB
 
     subgraph Frontend["SkillUp web application"]
       WEB[React UI]
-      PAGES[Home · Courses · Course Player]
-      DASH[Student Dashboard]
+      PAGES[Home and course catalogue]
+      DASH[Student dashboard]
+      PLAYER[Course learning pages]
       AI[AI Tutor interface]
     end
 
     subgraph Backend["Application and service layer"]
       APP[TanStack Start application]
       AUTH[Supabase Auth]
-      API[Server routes / application logic]
+      API[Server routes and application logic]
       TUTOR[AI Tutor service integration]
     end
 
@@ -117,9 +119,11 @@ flowchart TB
     A --> WEB
     WEB --> PAGES
     WEB --> DASH
+    WEB --> PLAYER
     WEB --> AI
     PAGES --> APP
     DASH --> APP
+    PLAYER --> APP
     AI --> TUTOR
     APP --> AUTH
     APP --> API
@@ -128,7 +132,7 @@ flowchart TB
     DB --- RLS
     TUTOR --> API
 ```
-This is a logical, high-level view of the intended/current application components, not a verified deployment topology. Exact server routes, AI provider configuration, database tables and access policies should be documented from the implementation as they are audited.
+This is a high-level logical view of the application components, not a verified production deployment topology. Exact routes, AI provider configuration, database tables and access policies should be documented from the implementation as they are audited.
 Technology stack
 Area	Technology
 Application framework	TanStack Start
@@ -154,7 +158,7 @@ npm install
 3. Configure environment variables
 Create a local .env file based on .env.example and provide the required Supabase configuration.
 
-Keep .env out of Git. Never place a Supabase service-role key or other privileged secret in browser code, public files, screenshots, or the repository. Privileged keys must remain server-side.
+Keep .env out of Git. Never place a Supabase service-role key or other privileged secret in browser code, public files, screenshots or the repository. Privileged keys must remain server-side.
 4. Run the development server
 npm run dev
 Open the local address printed in the terminal.
